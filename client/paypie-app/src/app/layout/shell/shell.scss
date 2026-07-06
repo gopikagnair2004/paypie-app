@@ -1,0 +1,30 @@
+.shell-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.shell-body {
+  display: flex;
+  flex: 1;
+}
+
+app-sidebar {
+  width: 240px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 1rem;
+}
+
+.page-content {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+app-topbar {
+  display: block;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 1.5rem;
+}
